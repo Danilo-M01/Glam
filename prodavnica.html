@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prodavnica – GlamVet Veterinarski Proizvodi Online</title>
+  <meta name="description" content="Kupite veterinarske suplemente, vitamine i preparate za pse i mačke. GlamVet online prodavnica — dostava na kućnu adresu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="index.html" class="nav__logo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+      <span>Glam<strong>Vet</strong></span>
+    </a>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html" class="nav__link">Početna</a></li>
+      <li><a href="o-nama.html" class="nav__link">O Nama</a></li>
+      <li><a href="usluge.html" class="nav__link">Usluge</a></li>
+      <li><a href="prodavnica.html" class="nav__link active">Prodavnica</a></li>
+      <li><a href="kontakt.html" class="nav__link">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn--primary nav__cta">Zakaži Pregled</a>
+    <button class="hamburger" id="hamburger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+
+<div class="cart-icon" id="cartIcon" title="Korpa">
+  <i data-lucide="shopping-cart"></i>
+  <span class="cart-count">0</span>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-tag">Online Prodavnica</div>
+      <h1>Premium proizvodi<br />za vaše ljubimce</h1>
+      <p>Veterinarski preporučeni suplementi i preparati — dostavljamo na vašu adresu.</p>
+    </div>
+  </section>
+
+  <section class="shop-page section">
+    <div class="container">
+      <div class="shop-filters">
+        <button class="filter-btn active" data-filter="all">Sve</button>
+        <button class="filter-btn" data-filter="suplementi">Suplementi</button>
+        <button class="filter-btn" data-filter="dentalni">Dentalna nega</button>
+        <button class="filter-btn" data-filter="probiotici">Probiotici</button>
+        <button class="filter-btn" data-filter="vitamini">Vitamini</button>
+        <button class="filter-btn" data-filter="anti-parazit">Anti-parazit</button>
+      </div>
+
+      <div class="products-grid">
+        <div class="product-card" data-category="suplementi">
+          <div class="product-card__img"><img src="images/shop_products.webp" alt="Omega-3 za pse" loading="lazy" /><span class="product-card__badge">Novo</span></div>
+          <div class="product-card__body">
+            <div class="product-card__name">Omega-3 za pse i mačke</div>
+            <div class="product-card__desc">Poboljšava sjaj dlake, zdravlje zglobova i imuni sistem. 60 kapsula.</div>
+            <div class="product-card__footer"><div class="product-card__price">1.890 RSD</div><button class="add-to-cart">Dodaj u Korpu</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-category="dentalni">
+          <div class="product-card__img"><img src="images/shop_products.webp" alt="Dentalni snakovi" loading="lazy" /><span class="product-card__badge product-card__badge--sale">-20%</span></div>
+          <div class="product-card__body">
+            <div class="product-card__name">Dentalni Snakovi Premium</div>
+            <div class="product-card__desc">Prirodno čišćenje zuba uz ukusnu poslasticu. 28 kom / pakovanje.</div>
+            <div class="product-card__footer"><div class="product-card__price">1.190 RSD <del>1.490 RSD</del></div><button class="add-to-cart">Dodaj u Korpu</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-category="probiotici">
+          <div class="product-card__img"><img src="images/shop_products.webp" alt="Probiotici" loading="lazy" /></div>
+          <div class="product-card__body">
+            <div class="product-card__name">Probiotici za digestiju</div>
+            <div class="product-card__desc">Balansira crevnu floru i poboljšava varenje. Preporučen od veterinara.</div>
+            <div class="product-card__footer"><div class="product-card__price">2.290 RSD</div><button class="add-to-cart">Dodaj u Korpu</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-category="vitamini">
+          <div class="product-card__img"><img src="images/shop_products.webp" alt="Multivitamini" loading="lazy" /><span class="product-card__badge">Bestseler</span></div>
+          <div class="product-card__body">
+            <div class="product-card__name">Multivitaminski Kompleks</div>
+            <div class="product-card__desc">Kompletna nutritivna podrška za pse svih rasa i starosnih kategorija.</div>
+            <div class="product-card__footer"><div class="product-card__price">2.590 RSD</div><button class="add-to-cart">Dodaj u Korpu</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-category="anti-parazit">
+          <div class="product-card__img"><img src="images/shop_products.webp" alt="Anti-parazitski šampon" loading="lazy" /></div>
+          <div class="product-card__body">
+            <div class="product-card__name">Anti-Parazitski Šampon</div>
+            <div class="product-card__desc">Efikasna zaštita od buva i krpelja. Nežna formula za osetljivu kožu.</div>
+            <div class="product-card__footer"><div class="product-card__price">890 RSD</div><button class="add-to-cart">Dodaj u Korpu</button></div>
+          </div>
+        </div>
+        <div class="product-card" data-category="suplementi">
+          <div class="product-card__img"><img src="images/shop_products.webp" alt="Zglobni suplementi" loading="lazy" /><span class="product-card__badge product-card__badge--sale">-15%</span></div>
+          <div class="product-card__body">
+            <div class="product-card__name">GlukoZAMIN za Zglobove</div>
+            <div class="product-card__desc">Idealno za starije pse i mačke. Smanjuje bol i poboljšava pokretljivost.</div>
+            <div class="product-card__footer"><div class="product-card__price">1.990 RSD <del>2.340 RSD</del></div><button class="add-to-cart">Dodaj u Korpu</button></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:56px;padding:36px;background:rgba(46,196,182,.06);border-radius:16px;display:grid;grid-template-columns:1fr 1fr;gap:24px;border:1px solid rgba(46,196,182,.15)">
+        <div style="display:flex;align-items:flex-start;gap:16px">
+          <div style="width:48px;height:48px;background:rgba(46,196,182,.12);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--teal)"><i data-lucide="truck"></i></div>
+          <div><h3 style="font-size:1rem;font-weight:700;margin-bottom:6px">Besplatna dostava</h3><p style="color:var(--text-light);font-size:.875rem;line-height:1.6">Za sve porudžbine iznad 3.000 RSD — dostava na kućnu adresu.</p></div>
+        </div>
+        <div style="display:flex;align-items:flex-start;gap:16px">
+          <div style="width:48px;height:48px;background:rgba(46,196,182,.12);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--teal)"><i data-lucide="stethoscope"></i></div>
+          <div><h3 style="font-size:1rem;font-weight:700;margin-bottom:6px">Veterinarski preporučeno</h3><p style="color:var(--text-light);font-size:.875rem;line-height:1.6">Svi proizvodi su provereni i preporučeni od strane GlamVet tima.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="nav__logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+        <span>Glam<strong>Vet</strong></span>
+      </a>
+      <p>Veterinarska ambulanta sa srcem — Beograd.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" class="social-link"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i data-lucide="facebook"></i></a>
+      </div>
+    </div>
+    <div class="footer__links"><h4>Navigacija</h4><ul><li><a href="index.html">Početna</a></li><li><a href="o-nama.html">O Nama</a></li><li><a href="usluge.html">Usluge</a></li><li><a href="prodavnica.html">Prodavnica</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+    <div class="footer__links"><h4>Usluge</h4><ul><li><a href="usluge.html#pregled">Opšti pregled</a></li><li><a href="usluge.html#smestaj">Smeštaj</a></li><li><a href="usluge.html#hirurgija">Hirurgija</a></li><li><a href="usluge.html#vakcinacija">Vakcinacija</a></li></ul></div>
+    <div class="footer__contact">
+      <h4>Kontakt</h4>
+      <p><i data-lucide="map-pin"></i>Miška Kranjca 10, Beograd</p>
+      <p><i data-lucide="phone"></i><a href="tel:+38100000000">+381 00 000 000</a></p>
+      <p><i data-lucide="mail"></i><a href="mailto:info@glamvet.rs">info@glamvet.rs</a></p>
+      <p><i data-lucide="clock"></i>Pon–Pet: 08–20h, Sub: 09–15h</p>
+    </div>
+  </div>
+  <div class="footer__bottom"><div class="container"><p>© 2025 GlamVet. Sva prava zadržana.</p><p>Dizajn: <a href="#">Premium Web Studio</a></p></div></div>
+</footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

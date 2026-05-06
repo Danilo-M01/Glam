@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>O Nama – GlamVet Veterinarska Ambulanta</title>
+  <meta name="description" content="Upoznajte GlamVet tim. Veterinarska ambulanta u Beogradu sa ocenom 4.8." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="index.html" class="nav__logo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+      <span>Glam<strong>Vet</strong></span>
+    </a>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html" class="nav__link">Početna</a></li>
+      <li><a href="o-nama.html" class="nav__link active">O Nama</a></li>
+      <li><a href="usluge.html" class="nav__link">Usluge</a></li>
+      <li><a href="prodavnica.html" class="nav__link">Prodavnica</a></li>
+      <li><a href="kontakt.html" class="nav__link">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn--primary nav__cta">Zakaži Pregled</a>
+    <button class="hamburger" id="hamburger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-tag">O Nama</div>
+      <h1>Nega koja se oseća<br />od prvog koraka.</h1>
+      <p>Upoznajte vrednosti i ljude koji stoje iza GlamVet brenda.</p>
+    </div>
+  </section>
+
+  <section class="about-preview section">
+    <div class="container about-preview__inner">
+      <div class="about-preview__img-wrap">
+        <img src="images/about_team.webp" alt="GlamVet veterinar" loading="lazy" />
+        <div class="about-preview__badge">
+          <span class="badge-num">4.8</span>
+          <span class="badge-stars">★★★★★</span>
+          <span class="badge-label">Google ocena</span>
+        </div>
+      </div>
+      <div class="about-preview__text">
+        <div class="section-tag">Naša priča</div>
+        <h2 class="section-title">Vaš ljubimac.<br />Naša strast, naša odgovornost.</h2>
+        <p class="about-preview__lead">GlamVet je nastao iz jednostavne ideje, stvoriti mesto gde svaki ljubimac dobija tretman koji zaslužuje, a svaki vlasnik puno poverenje. Sa 33 zadovoljna klijenta i ocenom 4.8, to nam polazi za rukom svaki dan.</p>
+        <p style="color:var(--text-light);font-size:.95rem;line-height:1.8;margin-bottom:28px">Naš doktor je prepoznat kao neko ko ne gleda samo na prihod, već ko zaista voli životinje i posvećuje im punu pažnju. To je ono što nas razlikuje.</p>
+        <ul class="about-preview__list">
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg></span> Iskusan i sertifikovan veterinarski tim</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg></span> Savremena dijagnostička oprema</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg></span> Sterilna i bezbedna sredina</li>
+          <li><span class="check"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--teal)" stroke-width="2.5" stroke-linecap="round"><polyline points="20,6 9,17 4,12"/></svg></span> Transparentna komunikacija i cene</li>
+        </ul>
+        <a href="kontakt.html" class="btn btn--primary" id="aboutContactBtn">Zakažite Posetu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-values section" style="background:var(--bg)">
+    <div class="container" style="text-align:center">
+      <div class="section-tag">Naše vrednosti</div>
+      <h2 class="section-title">Zašto nas biraju<br />vlasnici ljubimaca</h2>
+      <div class="values-grid">
+        <div class="value-card"><div class="value-card__icon"><i data-lucide="heart"></i></div><h3>Ljubav prema životinjama</h3><p>Svaki ljubimac nam je poseban. Tretiramo ih sa istom pažnjom kao i sopstvene kućne ljubimce.</p></div>
+        <div class="value-card"><div class="value-card__icon"><i data-lucide="microscope"></i></div><h3>Stručnost i znanje</h3><p>Kontinuirano se usavršavamo i pratimo najnovije veterinarske protokole i tehnike.</p></div>
+        <div class="value-card"><div class="value-card__icon"><i data-lucide="message-circle"></i></div><h3>Transparentna komunikacija</h3><p>Uvek objašnjavamo svaki korak, bez skrivenih cena i bez žurbe.</p></div>
+        <div class="value-card"><div class="value-card__icon"><i data-lucide="shield-check"></i></div><h3>Bezbednost na prvom mestu</h3><p>Sterilna sredina, provereni protokoli i pažljivo praćenje svakog pacijenta.</p></div>
+        <div class="value-card"><div class="value-card__icon"><i data-lucide="phone"></i></div><h3>Dostupnost</h3><p>Tu smo kada su vam potrebni za pitanja, zabrinutost i hitne situacije.</p></div>
+        <div class="value-card"><div class="value-card__icon"><i data-lucide="star"></i></div><h3>Poverenje klijenata</h3><p>Ocena 4.8 na Googleu nije slučajnost, to je rezultat svakodnevne posvećenosti.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews section">
+    <div class="container" style="text-align:center">
+      <div class="section-tag">Recenzije</div>
+      <h2 class="section-title">Šta kažu naši klijenti</h2>
+      <div class="reviews__grid">
+        <div class="review-card"><div class="review-card__stars">★★★★★</div><p class="review-card__text">"Jedino mesto gde moj pas ne strepi od pregleda. Osoblje je neverovatno ljubazno i profesionalno."</p><div class="review-card__author"><div class="author-avatar">M</div><div><strong>Marija T.</strong><span>Google recenzija</span></div></div></div>
+        <div class="review-card"><div class="review-card__stars">★★★★★</div><p class="review-card__text">"Dr. odmah pronašao problem koji drugi nisu ni primetili. Jasno objašnjava sve i nikad se ne žuri."</p><div class="review-card__author"><div class="author-avatar">N</div><div><strong>Nikola S.</strong><span>Google recenzija</span></div></div></div>
+        <div class="review-card"><div class="review-card__stars">★★★★★</div><p class="review-card__text">"Koristila smeštaj za moju mačku tokom odmora. Bila je mirna i srećna — to govori sve!"</p><div class="review-card__author"><div class="author-avatar">S</div><div><strong>Sofija B.</strong><span>Google recenzija</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner__inner">
+      <div class="cta-banner__text"><h2>Upoznajte nas <span>lično</span></h2><p>Zakažite termin i vidite sami zašto nas biraju.</p></div>
+      <div class="cta-banner__actions">
+        <a href="kontakt.html" class="btn btn--white btn--lg">Zakaži Pregled</a>
+        <a href="tel:+381 64 2580400" class="btn btn--ghost-white btn--lg"><i data-lucide="phone"></i> Pozovite Nas</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="nav__logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+        <span>Glam<strong>Vet</strong></span>
+      </a>
+      <p>Veterinarska ambulanta sa srcem, Beograd.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" class="social-link"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i data-lucide="facebook"></i></a>
+      </div>
+    </div>
+    <div class="footer__links"><h4>Navigacija</h4><ul><li><a href="index.html">Početna</a></li><li><a href="o-nama.html">O Nama</a></li><li><a href="usluge.html">Usluge</a></li><li><a href="prodavnica.html">Prodavnica</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+    <div class="footer__links"><h4>Usluge</h4><ul><li><a href="usluge.html#pregled">Opšti pregled</a></li><li><a href="usluge.html#smestaj">Smeštaj</a></li><li><a href="usluge.html#hirurgija">Hirurgija</a></li><li><a href="usluge.html#vakcinacija">Vakcinacija</a></li></ul></div>
+    <div class="footer__contact">
+      <h4>Kontakt</h4>
+      <p><i data-lucide="map-pin"></i>Miška Kranjca 10, Beograd</p>
+      <p><i data-lucide="phone"></i><a href="tel:+381 64 2580400">+381 64 2580400</a></p>
+      <p><i data-lucide="mail"></i><a href="mailto:info@glamvet.rs">info@glamvet.rs</a></p>
+      <p><i data-lucide="clock"></i>Pon–Pet: 08–20h, Sub: 09–15h</p>
+    </div>
+  </div>
+  <div class="footer__bottom"><div class="container"><p>© 2025 GlamVet. Sva prava zadržana.</p><p>Dizajn: <a href="#">Premium Web Studio</a></p></div></div>
+</footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

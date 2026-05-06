@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Usluge – GlamVet Veterinarska Ambulanta Beograd</title>
+  <meta name="description" content="Veterinarske usluge u Beogradu: opšti pregled, smeštaj ljubimaca, hirurgija, vakcinacija i dijagnostika. GlamVet — ocena 4.8." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="index.html" class="nav__logo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+      <span>Glam<strong>Vet</strong></span>
+    </a>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html" class="nav__link">Početna</a></li>
+      <li><a href="o-nama.html" class="nav__link">O Nama</a></li>
+      <li><a href="usluge.html" class="nav__link active">Usluge</a></li>
+      <li><a href="prodavnica.html" class="nav__link">Prodavnica</a></li>
+      <li><a href="kontakt.html" class="nav__link">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn--primary nav__cta">Zakaži Pregled</a>
+    <button class="hamburger" id="hamburger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-tag">Naše Usluge</div>
+      <h1>Kompletna nega<br />za vašeg ljubimca</h1>
+      <p>Od preventive do hirurgije — sve na jednom mestu, sa maksimalnom pažnjom.</p>
+    </div>
+  </section>
+
+  <section class="services-full">
+    <div class="container">
+      <div class="service-full-item" id="pregled">
+        <div class="service-full-img"><img src="images/checkup_service.webp" alt="Opšti veterinarski pregled" loading="lazy" /></div>
+        <div class="service-full-text">
+          <div class="section-tag">Preventiva</div>
+          <h2>Opšti Pregled</h2>
+          <p>Kompletan klinički pregled vašeg ljubimca — od glave do repa. Pregledi su osnova prevencije i ranog otkrivanja bolesti. Redovnim pregledima osiguravate dug i zdrav život svom ljubimcu.</p>
+          <div class="service-price" style="display:flex;gap:20px;flex-wrap:wrap">
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="clock" style="width:15px;height:15px;color:var(--teal)"></i>20–40 min</span>
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="banknote" style="width:15px;height:15px;color:var(--teal)"></i>od 2.500 RSD</span>
+          </div>
+          <a href="kontakt.html" class="btn btn--primary">Zakaži Pregled</a>
+        </div>
+      </div>
+
+      <div class="service-full-item service-full-item--reverse" id="smestaj">
+        <div class="service-full-img"><img src="images/boarding_service.webp" alt="Smeštaj ljubimaca" loading="lazy" /></div>
+        <div class="service-full-text">
+          <div class="section-tag">Smeštaj</div>
+          <h2>Smeštaj Ljubimaca</h2>
+          <p>Kada ste na putu, vaš ljubimac je u sigurnim rukama. Nudimo udoban i bezbezbedan smeštaj sa stalnim nadzorom, redovnim obrocima i igrom.</p>
+          <div class="service-price" style="display:flex;gap:20px;flex-wrap:wrap">
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="clock" style="width:15px;height:15px;color:var(--teal)"></i>Po danu</span>
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="banknote" style="width:15px;height:15px;color:var(--teal)"></i>od 2.000 RSD / dan</span>
+          </div>
+          <a href="kontakt.html" class="btn btn--primary">Zakaži Smeštaj</a>
+        </div>
+      </div>
+
+      <div class="service-full-item" id="hirurgija">
+        <div class="service-full-img"><img src="images/surgery_service.webp" alt="Veterinarska hirurgija" loading="lazy" /></div>
+        <div class="service-full-text">
+          <div class="section-tag">Hirurgija</div>
+          <h2>Operativni Zahvati</h2>
+          <p>Savremena operativna sala opremljena po najvišim standardima. Kastracija, sterilizacija, ortopedija i meka tkiva — sve sa maksimalnom bezbednošću i post-operativnom negom.</p>
+          <div class="service-price" style="display:flex;gap:20px;flex-wrap:wrap">
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="clock" style="width:15px;height:15px;color:var(--teal)"></i>Prema tipu zahvata</span>
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="banknote" style="width:15px;height:15px;color:var(--teal)"></i>od 8.000 RSD</span>
+          </div>
+          <a href="kontakt.html" class="btn btn--primary">Konsultacija</a>
+        </div>
+      </div>
+
+      <div class="service-full-item service-full-item--reverse" id="vakcinacija">
+        <div class="service-full-img" style="background:linear-gradient(135deg,#e8f9f8,#b2ebe8);border-radius:16px;display:flex;align-items:center;justify-content:center;height:380px">
+          <i data-lucide="syringe" style="width:80px;height:80px;color:var(--teal);opacity:.6"></i>
+        </div>
+        <div class="service-full-text">
+          <div class="section-tag">Preventiva</div>
+          <h2>Vakcinacija i Deparazitacija</h2>
+          <p>Redovna vakcinacija je najvažniji korak u zaštiti vašeg ljubimca od zaraznih bolesti. Pratimo aktuelne protokole i vodimo kartone vakcinacije za svakog pacijenta.</p>
+          <div class="service-price" style="display:flex;gap:20px;flex-wrap:wrap">
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="clock" style="width:15px;height:15px;color:var(--teal)"></i>15–20 min</span>
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="banknote" style="width:15px;height:15px;color:var(--teal)"></i>od 1.500 RSD</span>
+          </div>
+          <a href="kontakt.html" class="btn btn--primary">Zakaži Vakcinaciju</a>
+        </div>
+      </div>
+
+      <div class="service-full-item" id="dijagnostika">
+        <div class="service-full-img" style="background:linear-gradient(135deg,#e8f9f8,#b2ebe8);border-radius:16px;display:flex;align-items:center;justify-content:center;height:380px">
+          <i data-lucide="microscope" style="width:80px;height:80px;color:var(--teal);opacity:.6"></i>
+        </div>
+        <div class="service-full-text">
+          <div class="section-tag">Dijagnostika</div>
+          <h2>Laboratorija i Dijagnostika</h2>
+          <p>Krvne analize, urin analize, EKG, ultrazvuk i RTG — sve na jednom mestu. Brzi rezultati i stručna interpretacija za tačnu dijagnozu.</p>
+          <div class="service-price" style="display:flex;gap:20px;flex-wrap:wrap">
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="clock" style="width:15px;height:15px;color:var(--teal)"></i>Prema analizi</span>
+            <span style="display:flex;align-items:center;gap:8px"><i data-lucide="banknote" style="width:15px;height:15px;color:var(--teal)"></i>od 2.000 RSD</span>
+          </div>
+          <a href="kontakt.html" class="btn btn--primary">Zakaži Analizu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner__inner">
+      <div class="cta-banner__text">
+        <h2>Niste sigurni <span>koja usluga?</span></h2>
+        <p>Pozovite nas ili zakažite konsultaciju — besplatno savetujemo.</p>
+      </div>
+      <div class="cta-banner__actions">
+        <a href="kontakt.html" class="btn btn--white btn--lg">Zakaži Odmah</a>
+        <a href="tel:+38100000000" class="btn btn--ghost-white btn--lg"><i data-lucide="phone"></i> Pozovite Nas</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="nav__logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+        <span>Glam<strong>Vet</strong></span>
+      </a>
+      <p>Veterinarska ambulanta sa srcem — Beograd.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" class="social-link"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i data-lucide="facebook"></i></a>
+      </div>
+    </div>
+    <div class="footer__links"><h4>Navigacija</h4><ul><li><a href="index.html">Početna</a></li><li><a href="o-nama.html">O Nama</a></li><li><a href="usluge.html">Usluge</a></li><li><a href="prodavnica.html">Prodavnica</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+    <div class="footer__links"><h4>Usluge</h4><ul><li><a href="usluge.html#pregled">Opšti pregled</a></li><li><a href="usluge.html#smestaj">Smeštaj</a></li><li><a href="usluge.html#hirurgija">Hirurgija</a></li><li><a href="usluge.html#vakcinacija">Vakcinacija</a></li></ul></div>
+    <div class="footer__contact">
+      <h4>Kontakt</h4>
+      <p><i data-lucide="map-pin"></i>Miška Kranjca 10, Beograd</p>
+      <p><i data-lucide="phone"></i><a href="tel:+38100000000">+381 00 000 000</a></p>
+      <p><i data-lucide="mail"></i><a href="mailto:info@glamvet.rs">info@glamvet.rs</a></p>
+      <p><i data-lucide="clock"></i>Pon–Pet: 08–20h, Sub: 09–15h</p>
+    </div>
+  </div>
+  <div class="footer__bottom"><div class="container"><p>© 2025 GlamVet. Sva prava zadržana.</p><p>Dizajn: <a href="#">Premium Web Studio</a></p></div></div>
+</footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

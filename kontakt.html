@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontakt – GlamVet Veterinarska Ambulanta Beograd</title>
+  <meta name="description" content="Zakažite pregled u GlamVet ambulanti. Adresa: Miška Kranjca 10, Beograd." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="index.html" class="nav__logo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+      <span>Glam<strong>Vet</strong></span>
+    </a>
+    <ul class="nav__menu" id="navMenu">
+      <li><a href="index.html" class="nav__link">Početna</a></li>
+      <li><a href="o-nama.html" class="nav__link">O Nama</a></li>
+      <li><a href="usluge.html" class="nav__link">Usluge</a></li>
+      <li><a href="prodavnica.html" class="nav__link">Prodavnica</a></li>
+      <li><a href="kontakt.html" class="nav__link active">Kontakt</a></li>
+    </ul>
+    <a href="kontakt.html" class="btn btn--primary nav__cta">Zakaži Pregled</a>
+    <button class="hamburger" id="hamburger" aria-label="Meni"><span></span><span></span><span></span></button>
+  </nav>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <div class="section-tag">Kontakt</div>
+      <h1>Zakažite pregled<br />za vašeg ljubimca</h1>
+      <p>Brzo i lako — popunite formu ili nas direktno pozovite.</p>
+    </div>
+  </section>
+
+  <section class="contact-layout section">
+    <div class="container contact-grid">
+      <div class="contact-form">
+        <h2>Zakaži Pregled</h2>
+        <p>Popunite formu i kontaktiraćemo vas u roku od 24h.</p>
+        <form id="bookingForm" novalidate>
+          <div class="form-group"><label for="ownerName">Vaše ime i prezime *</label><input type="text" id="ownerName" name="ownerName" placeholder="Npr. Marija Petrović" required /></div>
+          <div class="form-group"><label for="phone">Broj telefona *</label><input type="tel" id="phone" name="phone" placeholder="+381 6X XXX XXXX" required /></div>
+          <div class="form-group"><label for="email">Email adresa</label><input type="email" id="email" name="email" placeholder="vas@email.com" /></div>
+          <div class="form-group"><label for="petName">Ime ljubimca *</label><input type="text" id="petName" name="petName" placeholder="Npr. Max" required /></div>
+          <div class="form-group">
+            <label for="service">Vrsta usluge *</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Izaberite uslugu</option>
+              <option value="pregled">Opšti pregled</option>
+              <option value="vakcinacija">Vakcinacija</option>
+              <option value="smestaj">Smeštaj</option>
+              <option value="hirurgija">Hirurgija / konsultacija</option>
+              <option value="dijagnostika">Dijagnostika</option>
+              <option value="drugo">Drugo</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">Napomena (opciono)</label><textarea id="message" name="message" placeholder="Opišite problem ili postavite pitanje..."></textarea></div>
+          <button type="submit" class="btn btn--primary" style="width:100%;justify-content:center">Zakaži Pregled</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h2>Gde nas naći</h2>
+        <div class="info-card">
+          <div class="info-card__icon"><i data-lucide="map-pin"></i></div>
+          <div class="info-card__text"><strong>Adresa</strong><p>Miška Kranjca 10, Beograd</p></div>
+        </div>
+        <div class="info-card">
+          <div class="info-card__icon"><i data-lucide="phone"></i></div>
+          <div class="info-card__text"><strong>Telefon</strong><a href="tel:+38100000000">+381 00 000 000</a></div>
+        </div>
+        <div class="info-card">
+          <div class="info-card__icon"><i data-lucide="mail"></i></div>
+          <div class="info-card__text"><strong>Email</strong><a href="mailto:info@glamvet.rs">info@glamvet.rs</a></div>
+        </div>
+        <div class="info-card">
+          <div class="info-card__icon"><i data-lucide="clock"></i></div>
+          <div class="info-card__text"><strong>Radno vreme</strong><p>Pon–Pet: 08:00–20:00<br />Subota: 09:00–15:00<br />Nedelja: zatvoreno</p></div>
+        </div>
+        <div class="map-embed">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2830.8!2d20.4651!3d44.8176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDTCsDQ5JzAzLjQiTiAyMMKwMjcnNTQuNCJF!5e0!3m2!1ssr!2srs!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="GlamVet lokacija na mapi"></iframe>
+        </div>
+        <div style="margin-top:24px;padding:20px;background:rgba(46,196,182,.08);border-radius:12px;border-left:4px solid var(--teal)">
+          <p style="font-size:.9rem;color:var(--text);font-weight:600;margin-bottom:6px">★ 4.8 / 5 — 33 Google recenzije</p>
+          <p style="font-size:.85rem;color:var(--text-light)">Poverenje koje se gradi svaki dan — pregled po pregled.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="index.html" class="nav__logo">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="var(--teal)"><ellipse cx="4.8" cy="5.8" rx="1.6" ry="2.1" transform="rotate(-12 4.8 5.8)"/><ellipse cx="9.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="14.5" cy="3.5" rx="1.4" ry="1.9"/><ellipse cx="19.2" cy="5.8" rx="1.6" ry="2.1" transform="rotate(12 19.2 5.8)"/><path d="M12 9C7.6 9 5 11.6 5 14.5c0 2.3 1.8 3.9 4.5 3.9h5c2.7 0 4.5-1.6 4.5-3.9C19 11.6 16.4 9 12 9z"/></svg>
+        <span>Glam<strong>Vet</strong></span>
+      </a>
+      <p>Veterinarska ambulanta sa srcem — Beograd.</p>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram" class="social-link"><i data-lucide="instagram"></i></a>
+        <a href="#" aria-label="Facebook" class="social-link"><i data-lucide="facebook"></i></a>
+      </div>
+    </div>
+    <div class="footer__links"><h4>Navigacija</h4><ul><li><a href="index.html">Početna</a></li><li><a href="o-nama.html">O Nama</a></li><li><a href="usluge.html">Usluge</a></li><li><a href="prodavnica.html">Prodavnica</a></li><li><a href="kontakt.html">Kontakt</a></li></ul></div>
+    <div class="footer__links"><h4>Usluge</h4><ul><li><a href="usluge.html#pregled">Opšti pregled</a></li><li><a href="usluge.html#smestaj">Smeštaj</a></li><li><a href="usluge.html#hirurgija">Hirurgija</a></li><li><a href="usluge.html#vakcinacija">Vakcinacija</a></li></ul></div>
+    <div class="footer__contact">
+      <h4>Kontakt</h4>
+      <p><i data-lucide="map-pin"></i>Miška Kranjca 10, Beograd</p>
+      <p><i data-lucide="phone"></i><a href="tel:+38 64 2580400">+38164 2580400</a></p>
+      <p><i data-lucide="mail"></i><a href="mailto:info@glamvet.rs">info@glamvet.rs</a></p>
+      <p><i data-lucide="clock"></i>Pon–Pet: 08–20h, Sub: 09–15h</p>
+    </div>
+  </div>
+  <div class="footer__bottom"><div class="container"><p>© 2025 GlamVet. Sva prava zadržana.</p><p>Dizajn: <a href="#">Premium Web Studio</a></p></div></div>
+</footer>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
